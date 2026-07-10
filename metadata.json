@@ -1,0 +1,8 @@
+{
+  "name": "SchemaGen AI",
+  "description": "Futuristic AI-powered database designer, ER diagram visualizer, and SQL generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
